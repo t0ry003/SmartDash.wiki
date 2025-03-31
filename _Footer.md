@@ -8,5 +8,5 @@
 </p>
 
 <p align="center">
-  &copy; 2023 SmartDash. All rights reserved.
+  &copy; 2025 SmartDash. All rights reserved.
 </p>
