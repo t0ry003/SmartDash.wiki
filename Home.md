@@ -148,6 +148,8 @@ Fetches data from a Fronius device by its IP address.
 - **Returns:**
   - `dict`: The data from the Fronius device.
 
+---
+
 ## setup.py
 
 ### Utility Functions
